@@ -79,6 +79,12 @@ I was posting on LinkedIn weekly and had no idea what was working. LinkedIn's an
 
 The tool is simple on purpose. No dashboards, no accounts, no SaaS. Just a CLI and a local database. Log your posts, add your metrics, and let the data tell you what to do.
 
+## Author
+
+**Matt MacDonald** -- building public record intelligence infrastructure. I post about data pipelines, government transparency, and AI automation.
+
+[LinkedIn](https://www.linkedin.com/in/mattmacdonald2/) | [GitHub](https://github.com/driki)
+
 ## License
 
 MIT
